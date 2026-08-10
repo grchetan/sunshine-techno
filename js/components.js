@@ -535,6 +535,60 @@ function renderEnquiryForm(containerId) {
   form.addEventListener('submit', (e) => handleEnquirySubmit(e, containerId));
 }
 
+// Party Confetti Burst Celebration Animation
+function launchConfettiCelebration() {
+  const existing = document.getElementById('confetti-holder');
+  if (existing) existing.remove();
+
+  const container = document.createElement('div');
+  container.id = 'confetti-holder';
+  container.className = 'confetti-container';
+
+  const colors = [
+    '#f5c842', // Sunshine Gold
+    '#3b6fd4', // Royal Blue
+    '#00d2ff', // Electric Cyan
+    '#ff2a85', // Celebration Pink
+    '#10b981', // Emerald Green
+    '#ff7b25', // Vivid Orange
+    '#a855f7', // Bright Purple
+  ];
+
+  const shapes = ['square', 'rectangle', 'circle', 'ribbon'];
+  const count = 95;
+
+  for (let i = 0; i < count; i++) {
+    const confetti = document.createElement('div');
+    confetti.className = 'confetti-piece';
+
+    const color = colors[Math.floor(Math.random() * colors.length)];
+    const shape = shapes[Math.floor(Math.random() * shapes.length)];
+    const left = Math.random() * 100;
+    const delay = Math.random() * 0.7;
+    const duration = 2.4 + Math.random() * 1.6;
+    const width = Math.floor(8 + Math.random() * 10);
+    const height = shape === 'ribbon' ? width * 3.2 : (shape === 'rectangle' ? width * 1.8 : width);
+    const borderRadius = shape === 'circle' ? '50%' : (shape === 'ribbon' ? '2px' : '3px');
+
+    confetti.style.left = `${left}%`;
+    confetti.style.width = `${width}px`;
+    confetti.style.height = `${height}px`;
+    confetti.style.backgroundColor = color;
+    confetti.style.borderRadius = borderRadius;
+    confetti.style.animationDelay = `${delay}s`;
+    confetti.style.animationDuration = `${duration}s`;
+    confetti.style.boxShadow = `0 2px 8px ${color}80`;
+
+    container.appendChild(confetti);
+  }
+
+  document.body.appendChild(container);
+
+  setTimeout(() => {
+    container.remove();
+  }, 4500);
+}
+
 function handleEnquirySubmit(e, id) {
   e.preventDefault();
   const form = e.target;
@@ -590,15 +644,19 @@ function handleEnquirySubmit(e, id) {
   btn.innerHTML = `<span class="spinner"></span> Submitting…`;
 
   const showSuccessUI = () => {
+    launchConfettiCelebration();
+
     const container = document.getElementById(id);
     container.innerHTML = `
-      <div class="form-success">
-        <div class="form-success-icon">${icons.checkCircle}</div>
-        <h3>Enquiry Received</h3>
-        <p>Thanks for reaching out! Our training team will contact you back shortly.</p>
+      <div class="form-success-celebrate">
+        <div class="form-success-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+        </div>
+        <h3>🎉 Enquiry Received!</h3>
+        <p>Thank you for reaching out! Our training team will contact you back shortly.</p>
       </div>
     `;
-    showToast('Thank you! Your enquiry has been submitted successfully.', 'success');
+    showToast('🎉 Thank you! Your enquiry has been submitted successfully.', 'success');
   };
 
   if (siteConfig.googleSheetAppUrl && siteConfig.googleSheetAppUrl.trim() !== '') {
