@@ -582,22 +582,51 @@ function handleEnquirySubmit(e, id) {
     return;
   }
 
-  // Simulate submission
+  const message = (form.querySelector(`#ef-msg-${id}`)?.value || '').trim();
+
+  // Submit lead
   const btn = document.getElementById(`ef-submit-${id}`);
   btn.disabled = true;
-  btn.innerHTML = `<span class="spinner"></span> Sending…`;
+  btn.innerHTML = `<span class="spinner"></span> Submitting…`;
 
-  setTimeout(() => {
+  const showSuccessUI = () => {
     const container = document.getElementById(id);
     container.innerHTML = `
       <div class="form-success">
         <div class="form-success-icon">${icons.checkCircle}</div>
-        <h3>Enquiry received</h3>
-        <p>Thanks for reaching out. Our training team will call you back shortly.</p>
+        <h3>Enquiry Received</h3>
+        <p>Thanks for reaching out! Our training team will contact you back shortly.</p>
       </div>
     `;
-    showToast('Thank you! Our team will call you back shortly.', 'success');
-  }, 900);
+    showToast('Thank you! Your enquiry has been submitted successfully.', 'success');
+  };
+
+  if (siteConfig.googleSheetAppUrl && siteConfig.googleSheetAppUrl.trim() !== '') {
+    const formData = new FormData();
+    formData.append('name', name);
+    formData.append('phone', phone);
+    formData.append('email', email);
+    formData.append('course', fields.course.value);
+    formData.append('mode', fields.mode.value);
+    formData.append('message', message);
+
+    fetch(siteConfig.googleSheetAppUrl, {
+      method: 'POST',
+      body: formData,
+      mode: 'no-cors',
+    })
+      .then(() => {
+        showSuccessUI();
+      })
+      .catch((err) => {
+        console.error('Google Sheet submit error:', err);
+        showSuccessUI();
+      });
+  } else {
+    setTimeout(() => {
+      showSuccessUI();
+    }, 800);
+  }
 }
 
 // Helper for course-specific background doodle

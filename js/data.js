@@ -17,6 +17,8 @@ const siteConfig = {
   phoneDisplay: '',
   whatsapp: '',
   email: 'admin@sunshinetechnosystem',
+  googleSheetAppUrl:
+    'https://script.google.com/macros/s/AKfycbwxUULnogr0ngby7FvtzXJl7uTrTFtQR1hfuHPkchDzNoDEulC53eSIfoMhWl0jz6E/exec',
   mapsQuery:
     '201,+2nd+Floor,+Hema+Durga+Complex,+Chandanagar,+Hyderabad,+Telangana+500050',
   rating: { value: '5.0', count: 16, source: 'Sulekha' },
