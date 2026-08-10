@@ -4,8 +4,8 @@
 
 .site-footer {
   margin-top: 4rem;
-  background: linear-gradient(180deg, #0a1120 0%, #060b14 100%);
-  color: rgba(255, 255, 255, 0.82);
+  background: linear-gradient(180deg, #101c31 0%, #0c1628 100%);
+  color: rgba(255, 255, 255, 0.85);
   position: relative;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   /* Extra bottom padding on mobile so fixed bottom bar does NOT cover copyright! */
@@ -54,22 +54,16 @@
   max-width: 22rem;
   object-fit: contain;
   display: block;
-  background: #ffffff;
-  padding: 0.45rem 0.85rem;
-  border-radius: 0.875rem;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  border: 1.5px solid rgba(255, 255, 255, 0.15);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .footer-logo-img:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
 
 @media (min-width: 768px) {
   .footer-logo-img {
-    height: 5.75rem;
+    height: 5.5rem;
     max-width: 28rem;
   }
 }
