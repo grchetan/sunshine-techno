@@ -147,38 +147,42 @@
         'training',
       );
 
-      // Mode cards (2-col grid with gradients)
+      // Mode cards (Magic UI Spotlight Glassmorphism)
       const modeCards = [
         {
           icon: icons.mapPin,
           title: 'Classroom Training',
           desc: 'Learn directly with trainers at our Lingampally, Hyderabad training center. Ideal for hands-on lab practice and in-person doubt clarification.',
-          gradient: 'linear-gradient(135deg,#1e3a5f 0%,#0f2744 100%)',
+          accent: '#f5c842',
+          spotlight: 'rgba(245, 200, 66, 0.22)',
         },
         {
           icon: featureIconSVGs.laptop,
           title: 'Live Online Training',
           desc: 'Attend instructor-led sessions remotely with the same syllabus and interaction as classroom training.',
-          gradient: 'linear-gradient(135deg,#1a3a2e 0%,#0d2419 100%)',
+          accent: '#3b6fd4',
+          spotlight: 'rgba(59, 111, 212, 0.25)',
         },
         {
           icon: featureIconSVGs.clock,
           title: 'Flexible Batches',
           desc: 'Weekday, weekend or other batch options based on trainer and seat availability.',
-          gradient: 'linear-gradient(135deg,#3a1e4f 0%,#250d3a 100%)',
+          accent: '#00d2ff',
+          spotlight: 'rgba(0, 210, 255, 0.22)',
         },
         {
           icon: featureIconSVGs.users,
           title: 'Small Batches',
           desc: 'Focused sessions that support individual attention and better doubt resolution.',
-          gradient: 'linear-gradient(135deg,#3a2e1e 0%,#2a1f0d 100%)',
+          accent: '#a855f7',
+          spotlight: 'rgba(168, 85, 247, 0.24)',
         },
       ];
 
       document.getElementById('modes-grid-2').innerHTML = modeCards
         .map(
           (m) => `
-      <div class="mode-card-gradient" style="background:${m.gradient}">
+      <div class="mode-card-gradient" style="--accent-glow:${m.accent}; --spotlight-color:${m.spotlight};">
         <div class="mode-card-icon-lg">${m.icon}</div>
         <h3>${m.title}</h3>
         <p>${m.desc}</p>
