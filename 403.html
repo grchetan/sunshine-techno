@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>403 — Access Denied | Sunshine Techno System</title>
+    <meta
+      name="description"
+      content="Access restricted. Return to Sunshine Techno System homepage or contact our support team."
+    />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#0e1729" />
+
+    <!-- Favicon Icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png" />
+    <link rel="shortcut icon" href="assets/favicon_io/favicon.ico" />
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .error-hero {
+        position: relative;
+        overflow: hidden;
+        background: radial-gradient(circle at 50% 30%, rgba(245, 200, 66, 0.12) 0%, rgba(14, 23, 41, 0.03) 70%);
+        padding: 5.5rem 0 4.5rem;
+        text-align: center;
+      }
+      .error-code-badge {
+        display: inline-block;
+        font-family: 'Manrope', sans-serif;
+        font-size: clamp(5rem, 12vw, 9.5rem);
+        font-weight: 900;
+        line-height: 1;
+        background: linear-gradient(135deg, #d97706 0%, var(--brand-blue) 50%, var(--sunshine) 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        letter-spacing: -0.04em;
+        margin-bottom: 0.5rem;
+        filter: drop-shadow(0 10px 20px rgba(14, 23, 41, 0.15));
+      }
+      .error-title {
+        font-size: clamp(1.75rem, 4vw, 2.5rem);
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 1rem;
+      }
+      .error-desc {
+        font-size: 1.0625rem;
+        color: var(--muted-fg);
+        max-width: 36rem;
+        margin: 0 auto 2rem;
+        line-height: 1.65;
+      }
+      .error-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="header-placeholder"></div>
+
+    <main class="main-content" id="main">
+      <!-- 403 ERROR HERO -->
+      <section class="error-hero">
+        <div class="container-page">
+          <div class="error-code-badge">403</div>
+          <h1 class="error-title">Access Restricted</h1>
+          <p class="error-desc">
+            You do not have permission to view or access this resource on Sunshine Techno System.
+          </p>
+          <div class="error-actions">
+            <a href="index.html" class="btn btn-hero btn-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:1.125rem;height:1.125rem"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+              Back to Home
+            </a>
+            <a href="contact.html" class="btn btn-sunshine btn-lg">
+              Contact Support
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <div id="floating-placeholder"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/cookie-consent.js"></script>
+    <script src="js/cursor.js"></script>
+    <script>
+      renderHeader();
+      renderFooter();
+      renderFloatingActions();
+    </script>
+  </body>
+</html>

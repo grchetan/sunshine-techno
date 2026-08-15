@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Page Not Found | Sunshine Techno System</title>
+    <meta
+      name="description"
+      content="The requested page could not be found. Return to Sunshine Techno System homepage or explore our IT and software courses."
+    />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#0e1729" />
+
+    <!-- Favicon Icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png" />
+    <link rel="shortcut icon" href="assets/favicon_io/favicon.ico" />
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .error-hero {
+        position: relative;
+        overflow: hidden;
+        background: radial-gradient(circle at 50% 30%, rgba(245, 200, 66, 0.12) 0%, rgba(14, 23, 41, 0.03) 70%);
+        padding: 5rem 0 4rem;
+        text-align: center;
+      }
+      .error-code-badge {
+        display: inline-block;
+        font-family: 'Manrope', sans-serif;
+        font-size: clamp(5rem, 12vw, 9.5rem);
+        font-weight: 900;
+        line-height: 1;
+        background: linear-gradient(135deg, var(--navy-deep) 0%, var(--brand-blue) 50%, var(--sunshine) 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        letter-spacing: -0.04em;
+        margin-bottom: 0.5rem;
+        filter: drop-shadow(0 10px 20px rgba(14, 23, 41, 0.15));
+      }
+      .error-title {
+        font-size: clamp(1.75rem, 4vw, 2.5rem);
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 1rem;
+      }
+      .error-desc {
+        font-size: 1.0625rem;
+        color: var(--muted-fg);
+        max-width: 36rem;
+        margin: 0 auto 2rem;
+        line-height: 1.65;
+      }
+      .error-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+      .error-quicklinks {
+        margin-top: 4rem;
+        padding-top: 3rem;
+        border-top: 1px solid var(--border);
+      }
+      .error-quicklinks-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.25rem;
+        margin-top: 1.75rem;
+      }
+      .error-link-card {
+        display: flex;
+        align-items: center;
+        gap: 0.875rem;
+        background: #fff;
+        border: 1.5px solid var(--border);
+        border-radius: 1rem;
+        padding: 1rem 1.25rem;
+        text-decoration: none;
+        color: var(--navy);
+        font-weight: 700;
+        transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      }
+      .error-link-card:hover {
+        transform: translateY(-3px);
+        border-color: var(--sunshine-deep);
+        box-shadow: var(--shadow-card);
+      }
+      .error-link-icon {
+        display: grid;
+        place-items: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 0.75rem;
+        background: rgba(245, 200, 66, 0.15);
+        color: var(--navy);
+        flex-shrink: 0;
+      }
+      .error-link-icon svg {
+        width: 1.25rem !important;
+        height: 1.25rem !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="header-placeholder"></div>
+
+    <main class="main-content" id="main">
+      <!-- 404 ERROR HERO -->
+      <section class="error-hero">
+        <div class="container-page">
+          <div class="error-code-badge">404</div>
+          <h1 class="error-title">Oops! Page Not Found</h1>
+          <p class="error-desc">
+            The page you are looking for might have been removed, had its name changed, or is temporarily unavailable. Let's get you back on track!
+          </p>
+          <div class="error-actions">
+            <a href="index.html" class="btn btn-hero btn-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:1.125rem;height:1.125rem"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+              Back to Home
+            </a>
+            <a href="courses.html" class="btn btn-sunshine btn-lg">
+              Explore Courses
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:1.125rem;height:1.125rem"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+            </a>
+            <a href="contact.html" class="btn btn-outline btn-lg">
+              Contact Support
+            </a>
+          </div>
+
+          <!-- POPULAR QUICK LINKS -->
+          <div class="error-quicklinks">
+            <h2 style="font-size:1.25rem;font-weight:800;color:var(--navy)">Looking for one of our top courses?</h2>
+            <div class="error-quicklinks-grid" id="error-quicklinks-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <div id="floating-placeholder"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/cookie-consent.js"></script>
+    <script src="js/cursor.js"></script>
+    <script>
+      renderHeader();
+      renderFooter();
+      renderFloatingActions();
+
+      const quickLinks = [
+        { title: 'Java Full Stack Training', icon: courseIconSVGs.java || icons.sparkles, slug: 'java' },
+        { title: 'Python Full Stack', icon: courseIconSVGs.python || icons.sparkles, slug: 'python' },
+        { title: 'Selenium Automation', icon: courseIconSVGs.selenium || icons.sparkles, slug: 'selenium' },
+        { title: 'SAP Modules Training', icon: courseIconSVGs.sap || icons.sparkles, slug: 'sap' },
+      ];
+
+      document.getElementById('error-quicklinks-grid').innerHTML = quickLinks
+        .map(
+          (item) => `
+        <a href="course-detail.html?slug=${item.slug}" class="error-link-card">
+          <div class="error-link-icon">${item.icon}</div>
+          <span>${item.title}</span>
+        </a>
+      `,
+        )
+        .join('');
+    </script>
+  </body>
+</html>

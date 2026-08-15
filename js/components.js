@@ -57,6 +57,10 @@ const courseIconSVGs = {
   'file-text': `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg>`,
   network: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/></svg>`,
   code: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>`,
+  java: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 2v2m0 0a4 4 0 004 4h4a4 4 0 004-4V2M6 4H4a2 2 0 00-2 2v1a7 7 0 007 7h6a7 7 0 007-7V6a2 2 0 00-2-2h-2M8 21h8m-4-4v4"/></svg>`,
+  python: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>`,
+  selenium: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+  sap: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"/></svg>`,
 };
 
 // Feature icon map
@@ -567,8 +571,14 @@ function launchConfettiCelebration() {
     const delay = Math.random() * 0.7;
     const duration = 2.4 + Math.random() * 1.6;
     const width = Math.floor(8 + Math.random() * 10);
-    const height = shape === 'ribbon' ? width * 3.2 : (shape === 'rectangle' ? width * 1.8 : width);
-    const borderRadius = shape === 'circle' ? '50%' : (shape === 'ribbon' ? '2px' : '3px');
+    const height =
+      shape === 'ribbon'
+        ? width * 3.2
+        : shape === 'rectangle'
+          ? width * 1.8
+          : width;
+    const borderRadius =
+      shape === 'circle' ? '50%' : shape === 'ribbon' ? '2px' : '3px';
 
     confetti.style.left = `${left}%`;
     confetti.style.width = `${width}px`;
@@ -656,10 +666,16 @@ function handleEnquirySubmit(e, id) {
         <p>Thank you for reaching out! Our training team will contact you back shortly.</p>
       </div>
     `;
-    showToast('🎉 Thank you! Your enquiry has been submitted successfully.', 'success');
+    showToast(
+      '🎉 Thank you! Your enquiry has been submitted successfully.',
+      'success',
+    );
   };
 
-  if (siteConfig.googleSheetAppUrl && siteConfig.googleSheetAppUrl.trim() !== '') {
+  if (
+    siteConfig.googleSheetAppUrl &&
+    siteConfig.googleSheetAppUrl.trim() !== ''
+  ) {
     const formData = new FormData();
     formData.append('name', name);
     formData.append('phone', phone);
