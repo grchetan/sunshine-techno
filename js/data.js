@@ -16,7 +16,7 @@ const siteConfig = {
   phone: '',
   phoneDisplay: '',
   whatsapp: '',
-  email: 'admin@sunshinetechnosystem',
+  email: 'info@sunshinetechnosystem.com',
   googleSheetAppUrl:
     'https://script.google.com/macros/s/AKfycbwxUULnogr0ngby7FvtzXJl7uTrTFtQR1hfuHPkchDzNoDEulC53eSIfoMhWl0jz6E/exec',
   mapsQuery:
