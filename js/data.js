@@ -6,8 +6,8 @@ const siteConfig = {
   tagline: 'IT & Software Training Institute in Hyderabad',
   domain: 'sunshinetechnosystem.com',
   address: {
-    line1: '201, 2nd Floor, Hema Durga Complex',
-    line2: 'Chandanagar',
+    line1: 'Flat No. 201, 2nd Floor, Hemadurga Galaxy',
+    line2: 'Near BHEL Cross Road, Lingampally',
     city: 'Hyderabad',
     state: 'Telangana',
     pin: '500050',
@@ -20,7 +20,7 @@ const siteConfig = {
   googleSheetAppUrl:
     'https://script.google.com/macros/s/AKfycbwxUULnogr0ngby7FvtzXJl7uTrTFtQR1hfuHPkchDzNoDEulC53eSIfoMhWl0jz6E/exec',
   mapsQuery:
-    '201,+2nd+Floor,+Hema+Durga+Complex,+Chandanagar,+Hyderabad,+Telangana+500050',
+    'Flat+No.+201,+2nd+Floor,+Hemadurga+Galaxy,+Near+BHEL+Cross+Road,+Lingampally,+Hyderabad,+Telangana+500050',
   rating: { value: '5.0', count: 16, source: 'Sulekha' },
   social: {
     facebook: 'https://www.facebook.com/SunshineTechnoSystem',
@@ -434,7 +434,7 @@ const faqs = [
   },
   {
     q: 'Where is Sunshine Techno System located?',
-    a: 'We are located at 2nd Floor, 201, Hema Durga Complex, Near BHEL X Road / Lingampally Bus Stop, Lingampally, Hyderabad — 500050.',
+    a: 'We are located at Flat No. 201, 2nd Floor, Hemadurga Galaxy, Near BHEL Cross Road, Lingampally, Hyderabad — 500050.',
   },
   {
     q: 'Can beginners join the courses?',
