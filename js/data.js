@@ -15,6 +15,8 @@ const siteConfig = {
   },
   phone: '+918341331105',
   phoneDisplay: '+91 83413 31105',
+  landline: '+914035888161',
+  landlineDisplay: '+91 40 3588 8161',
   whatsapp: '',
   email: 'info@sunshinetechnosystem.com',
   googleSheetAppUrl:

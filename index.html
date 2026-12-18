@@ -34,7 +34,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800;900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/style.css?v=20261218" />
+    <link rel="stylesheet" href="css/style.css?v=20261218b" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -50,7 +50,7 @@
           "postalCode": "500050",
           "addressCountry": "IN"
         },
-        "telephone": "+91-83413-31105",
+        "telephone": ["+91-83413-31105", "+91-40-3588-8161"],
         "email": "info@sunshinetechnosystem.com",
         "aggregateRating": {
           "@type": "AggregateRating",
@@ -650,10 +650,10 @@
     <div id="footer-placeholder"></div>
     <div id="floating-placeholder"></div>
 
-    <script src="js/data.js?v=20261218"></script>
-    <script src="js/components.js?v=20261218"></script>
-    <script src="js/cookie-consent.js?v=20261218"></script>
-    <script src="js/cursor.js?v=20261218"></script>
+    <script src="js/data.js?v=20261218b"></script>
+    <script src="js/components.js?v=20261218b"></script>
+    <script src="js/cookie-consent.js?v=20261218b"></script>
+    <script src="js/cursor.js?v=20261218b"></script>
     <script>
       // ---- Init shared ----
       renderHeader();
@@ -1053,6 +1053,7 @@
           title: 'Call or Email Us',
           lines: [
             `<a href="tel:${siteConfig.phone}" style="color:var(--navy);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:0.4rem;white-space:nowrap"><span style="width:1rem;height:1rem;display:inline-flex;color:var(--brand-blue)">${icons.phone}</span> ${siteConfig.phoneDisplay}</a>`,
+            `<a href="tel:${siteConfig.landline}" style="color:var(--navy);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:0.4rem;white-space:nowrap"><span style="width:1rem;height:1rem;display:inline-flex;color:var(--brand-blue)">${icons.landline}</span> ${siteConfig.landlineDisplay}</a>`,
             `<a href="mailto:${siteConfig.email}" style="color:var(--muted-fg);text-decoration:none;word-break:break-all">${siteConfig.email}</a>`,
             'Classroom & Online Training Available',
           ],

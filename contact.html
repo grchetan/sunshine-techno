@@ -32,7 +32,7 @@
       href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800;900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/style.css?v=20261218" />
+    <link rel="stylesheet" href="css/style.css?v=20261218b" />
   </head>
   <body>
     <div id="header-placeholder"></div>
@@ -78,10 +78,10 @@
     <div id="footer-placeholder"></div>
     <div id="floating-placeholder"></div>
 
-    <script src="js/data.js?v=20261218"></script>
-    <script src="js/components.js?v=20261218"></script>
-    <script src="js/cookie-consent.js?v=20261218"></script>
-    <script src="js/cursor.js?v=20261218"></script>
+    <script src="js/data.js?v=20261218b"></script>
+    <script src="js/components.js?v=20261218b"></script>
+    <script src="js/cookie-consent.js?v=20261218b"></script>
+    <script src="js/cursor.js?v=20261218b"></script>
     <script>
       renderHeader();
       renderFooter();
@@ -127,6 +127,17 @@
             <div class="contact-row-label">Phone</div>
             <div class="contact-row-value">
               <a href="tel:${siteConfig.phone}" style="color:var(--fg);text-decoration:none;white-space:nowrap">${siteConfig.phoneDisplay || siteConfig.phone}</a>
+            </div>
+          </div>
+        </div>` : ''}
+
+        ${siteConfig.landline ? `
+        <div class="contact-row">
+          <div class="contact-row-icon">${icons.landline}</div>
+          <div class="contact-row-content">
+            <div class="contact-row-label">Landline</div>
+            <div class="contact-row-value">
+              <a href="tel:${siteConfig.landline}" style="color:var(--fg);text-decoration:none;white-space:nowrap">${siteConfig.landlineDisplay || siteConfig.landline}</a>
             </div>
           </div>
         </div>` : ''}

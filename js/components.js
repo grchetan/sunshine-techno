@@ -8,6 +8,7 @@ const icons = {
   menu: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>`,
   x: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>`,
   phone: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.338c0-1.243.987-2.25 2.206-2.25h.672c.628 0 1.193.377 1.449.96l1.07 2.462a1.574 1.574 0 01-.354 1.812l-.654.583a13.32 13.32 0 005.514 5.514l.583-.654a1.574 1.574 0 011.812-.354l2.462 1.07c.583.257.96.821.96 1.449v.672A2.228 2.228 0 0117.663 21.75C9.135 21.75 2.25 14.865 2.25 6.338z"/></svg>`,
+  landline: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9.5A5.5 5.5 0 018.5 4h7A5.5 5.5 0 0121 9.5V11a1.5 1.5 0 01-1.5 1.5h-2A1.5 1.5 0 0116 11V9.5a1 1 0 00-1-1H9a1 1 0 00-1 1V11a1.5 1.5 0 01-1.5 1.5h-2A1.5 1.5 0 013 11V9.5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 12.5L4 18a2 2 0 002 2h12a2 2 0 002-2l-1-5.5M12 15.5h.01M9 15.5h.01M15 15.5h.01"/></svg>`,
   messageCircle: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>`,
   mapPin: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>`,
   mail: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>`,
@@ -236,6 +237,11 @@ function renderFooter() {
             <li class="footer-contact-item">
               ${icons.phone}
               <a href="tel:${siteConfig.phone}" style="white-space:nowrap">${siteConfig.phoneDisplay || siteConfig.phone}</a>
+            </li>` : ''}
+            ${siteConfig.landline ? `
+            <li class="footer-contact-item">
+              ${icons.landline}
+              <a href="tel:${siteConfig.landline}" style="white-space:nowrap">${siteConfig.landlineDisplay || siteConfig.landline}</a>
             </li>` : ''}
             <li class="footer-contact-item">
               ${icons.mail}
