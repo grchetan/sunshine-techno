@@ -232,6 +232,11 @@ function renderFooter() {
                 ${siteConfig.address.city} — ${siteConfig.address.pin}
               </span>
             </li>
+            ${siteConfig.phone ? `
+            <li class="footer-contact-item">
+              ${icons.phone}
+              <a href="tel:${siteConfig.phone}" style="white-space:nowrap">${siteConfig.phoneDisplay || siteConfig.phone}</a>
+            </li>` : ''}
             <li class="footer-contact-item">
               ${icons.mail}
               <a href="mailto:${siteConfig.email}" style="word-break:break-all">${siteConfig.email}</a>

@@ -13,8 +13,8 @@ const siteConfig = {
     pin: '500050',
     country: 'India',
   },
-  phone: '',
-  phoneDisplay: '',
+  phone: '+918341331105',
+  phoneDisplay: '+91 83413 31105',
   whatsapp: '',
   email: 'info@sunshinetechnosystem.com',
   googleSheetAppUrl:
